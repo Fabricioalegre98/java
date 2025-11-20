@@ -6,7 +6,6 @@ import java.awt.*;
 import java.awt.event.*;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
-import java.util.Date;
 
 public class AgendaTurnos extends JFrame {
     private DefaultTableModel modeloTabla;

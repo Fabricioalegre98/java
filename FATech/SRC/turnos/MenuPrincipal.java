@@ -14,17 +14,17 @@ public class MenuPrincipal extends JFrame {
         JButton btnVentas = new JButton("Simulador de Ventas");
         JButton btnReparaciones = new JButton("Gestor de Reparaciones");
 
-        btnTurnos.addActionListener(e -> {
+        btnTurnos.addActionListener(_ -> {
             AgendaTurnos agenda = new AgendaTurnos();
             agenda.mostrarVentana();
         });
 
-        btnVentas.addActionListener(e -> {
+        btnVentas.addActionListener(_ -> {
             ventas.SimuladorVentas ventas = new ventas.SimuladorVentas();
             ventas.mostrarVentana();
         });
 
-        btnReparaciones.addActionListener(e -> {
+        btnReparaciones.addActionListener(_ -> {
             GestorReparaciones gestor = new GestorReparaciones();
             gestor.mostrarVentana();
         });
